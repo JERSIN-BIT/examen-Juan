@@ -23,7 +23,7 @@ function Header() {
       <div className="header__marca">
         <div>
           <h1 className="header__titulo">MercaCauca</h1>
-          <p className="header__lema">Mercado en línea</p>
+          <p className="header__lema">TU MERCADO  ACTIVO 24/7</p>
         </div>
       </div>
 
