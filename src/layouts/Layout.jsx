@@ -1,26 +1,45 @@
-// Layout.jsx — ESTRUCTURA GENERAL DE LA PÁGINA
-// Header, Navbar y Footer son ESTÁTICOS: siempre se ven.
-// El Outlet reemplaza esa necesidad.
-import { Outlet } from 'react-router-dom';
+// src/App.jsx — MAPA DE RUTAS DE LA APLICACIÓN
+import { Routes, Route } from 'react-router-dom';
 
-import Header from '../components/Header.jsx';
-import Navbar from '../components/Navbar.jsx';
-import Footer from '../components/Footer.jsx';
+// Layout general (carpeta "layouts" en plural)
+import Layout from './layouts/Layout.jsx';
 
-function Layout() {
+// Sections
+import SectionCatalogo from './sections/SectionCatalogo.jsx';
+import SectionCompras from './sections/SectionCompras.jsx';
+
+// Pages
+import Inicio from './pages/Inicio.jsx';
+import ProductosFetch from './pages/ProductosFetch.jsx';
+import ProductosAxios from './pages/ProductosAxios.jsx';
+import Carrito from './pages/Carrito.jsx';
+import Resumen from './pages/Resumen.jsx';
+import NoEncontrado from './pages/NoEncontrado.jsx';
+
+function App() {
   return (
-    <div className="app">
-      <Header />
-      <Navbar />
+    <Routes>
+      {/* Ruta padre: el Layout siempre se ve; su Outlet cambia */}
+      <Route path="/" element={<Layout />}>
+        <Route index element={<Inicio />} />
 
-      {/* Contenido que cambia según la URL */}
-      <main className="contenido">
-        <Outlet />
-      </main>
+        {/* ---------- SECTION 1: VITRINA ---------- */}
+        <Route path="catalogo" element={<SectionCatalogo />}>
+          <Route index element={<ProductosFetch />} />
+          <Route path="axios" element={<ProductosAxios />} />
+        </Route>
 
-      <Footer />
-    </div>
+        {/* ---------- SECTION 2: COMPRAS ---------- */}
+        <Route path="compras" element={<SectionCompras />}>
+          <Route index element={<Carrito />} />
+          <Route path="resumen" element={<Resumen />} />
+        </Route>
+
+        {/* Cualquier otra URL que no exista */}
+        <Route path="*" element={<NoEncontrado />} />
+      </Route>
+    </Routes>
   );
 }
 
-export default Layout;
+export default App;
