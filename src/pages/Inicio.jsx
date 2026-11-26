@@ -17,12 +17,12 @@ function Inicio() {
       <div className="inicio__tarjetas">
         {/* Tarjeta de la Section 1 */}
         <article className="tarjeta-inicio">
-          <h3>Catálogo</h3>
+          <h3>Vitrina</h3>
           <p>Productos con fetch (FakeStoreAPI) y con Axios (DummyJSON).</p>
           <button
             type="button"
             className="btn btn--primario"
-            onClick={() => navigate('/catalogo')}
+            onClick={() => navigate('/vitrina')}
           >
             Ver catálogo
           </button>
