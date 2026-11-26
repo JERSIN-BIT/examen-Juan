@@ -3,7 +3,7 @@
 // Lee los productos del store y usa sus acciones:
 import { useNavigate } from 'react-router-dom';
 
-import { useCarritoStore } from '../store/useCarritoStore.js';
+import { useCarritoStore } from '../services/useCarritoStore.js';
 import { formatearPrecio } from '../utils/formato.js';
 
 function Carrito() {

@@ -1,7 +1,7 @@
 // SectionCompras.jsx — SECTION 2
 import { NavLink, Outlet } from 'react-router-dom';
 
-import { useCarritoStore } from '../store/useCarritoStore.js';
+import { useCarritoStore } from '../services/useCarritoStore.js';
 
 function SectionCompras() {
   // Cantidad de productos DIFERENTES en el carrito

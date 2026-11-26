@@ -3,7 +3,7 @@
 // - Calcula totales a partir del estado global (Zustand).
 import { useState, useEffect } from 'react';
 
-import { useCarritoStore } from '../store/useCarritoStore.js';
+import { useCarritoStore } from '../services/useCarritoStore.js';
 import { formatearPrecio } from '../utils/formato.js';
 
 const COSTO_ENVIO = 5;

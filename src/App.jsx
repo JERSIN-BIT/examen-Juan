@@ -1,8 +1,8 @@
 // src/App.jsx — MAPA DE RUTAS DE LA APLICACIÓN
 import { Routes, Route } from 'react-router-dom';
 
-// Layout general (ajusta la ruta si tu carpeta/archivo se llama distinto)
-import Layout from './layout/Layout.jsx';
+// Layout general
+import Layout from './layouts/Layout.jsx';
 
 // Sections
 import SectionCatalogo from './sections/SectionCatalogo.jsx';

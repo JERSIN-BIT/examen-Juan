@@ -4,8 +4,8 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 
-import { apiDummy } from '../services/apiDummy.js';
-import { useCarritoStore } from '../store/useCarritoStore.js';
+import { apiDummy } from '../store/apiDummy.js';
+import { useCarritoStore } from '../services/useCarritoStore.js';
 import { formatearPrecio } from '../utils/formato.js';
 
 // Algunas categorías que existen en DummyJSON

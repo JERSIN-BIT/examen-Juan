@@ -6,7 +6,8 @@
 //  - useState useEffect  useCarritoStore
 import { useState, useEffect } from 'react';
 
-import { useCarritoStore } from '../store/useCarritoStore.js';
+import { useCarritoStore } from '../services/useCarritoStore.js';
+import { formatearPrecio } from '../utils/formato.js';
 const URL_FAKESTORE = 'https://fakestoreapi.com/products';
 
 function ProductosFetch() {

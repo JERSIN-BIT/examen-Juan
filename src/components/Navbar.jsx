@@ -5,7 +5,7 @@ import { useNavigate, useLocation } from 'react-router-dom';
 // Arreglo de configuración: así no repetimos 4 veces el mismo botón.
 const BOTONES = [
   { texto: 'Inicio', icono: '🏠', ruta: '/', exacta: true },
-  { texto: 'Vitrina', icono: '🛍️', ruta: '/vitrina', exacta: false },
+  { texto: 'Vitrina', icono: '🛍️', ruta: '/catalogo', exacta: false },
   { texto: 'Mi canasta', icono: '🛒', ruta: '/compras', exacta: true },
   { texto: 'Mi pedido', icono: '🧾', ruta: '/compras/resumen', exacta: true },
 ];
