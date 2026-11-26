@@ -7,6 +7,8 @@ function Inicio() {
   const navigate = useNavigate();
 
   return (
+
+    
     <div className="inicio">
       <h2 className="inicio__titulo">Bienvenido a MercaCauca</h2>
       <p className="inicio__texto">
